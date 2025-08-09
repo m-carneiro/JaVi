@@ -1,0 +1,12 @@
+{{define "partials/episode_item.html"}}
+<li id="ep-{{.Ep.ID}}">
+    S{{.Ep.SeasonNumber}}E{{.Ep.EpisodeNumber}} — {{.Ep.Name}}
+    <button
+        hx-post="/episodes/{{.Ep.ID}}/toggle"
+        hx-target="#ep-{{.Ep.ID}}"
+        hx-swap="outerHTML"
+    >
+        {{if .Watched}}✔️ Visto (desfazer){{else}}Marcar como visto{{end}}
+    </button>
+</li>
+{{end}}

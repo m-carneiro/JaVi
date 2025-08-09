@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8" />
+        <title>{{block "title" .}}WatchIt{{end}}</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <script src="/static/htmx.min.js"></script>
+        <link rel="stylesheet" href="/static/styles.css" />
+    </head>
+    <body>
+        <header><a href="/">WatchIt</a></header>
+        <main>{{block "content" .}}{{end}}</main>
+    </body>
+</html>

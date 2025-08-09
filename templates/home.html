@@ -1,0 +1,17 @@
+{{define "title"}}Início{{end}}
+{{template "base.html" .}}
+{{define "content"}}
+  <h1>Continuando</h1>
+  {{if .Episodes}}
+    <ul id="episodes">
+      {{range .Episodes}}
+        <li>
+          S{{.SeasonNumber}}E{{.EpisodeNumber}} — {{.Name}}
+        </li>
+      {{end}}
+    </ul>
+  {{else}}
+    <p>Nenhum episódio ainda. Importe algo! (vamos ligar a TMDb já já)</p>
+  {{end}}
+{{end}}
+
